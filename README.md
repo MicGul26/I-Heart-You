@@ -1,15 +1,9 @@
-# EverBloom
+# I <3 You
 
-A cinematic generative particle artwork, rendered in real time using vanilla JavaScript and WebGL GLSL shaders. No external dependencies, images, APIs, or backend.
+A generative particle artwork, rendered in real time using vanilla JavaScript and WebGL GLSL shaders. No external dependencies, images, APIs, or backend.
 
 ## Run
 Open `index.html` in a modern browser with WebGL enabled. The animation and soundtrack attempt to play automatically. If the browser blocks audible autoplay, tap once anywhere on the canvas to start both together. Drag with a mouse to orbit and use the scroll wheel to zoom. On a touch screen, a single-finger drag orbits the sculpture. Two fingers pinch to zoom or twist to orbit. Particle density is fixed at every zoom level, with a minimum visible point size for phone displays. Reload to restart. The experience has no on-screen controls or text.
-
-## GitHub Pages
-1. Create a repository (for example, `EverBloom`).
-2. Upload the HTML, CSS and JavaScript into the repository root, then commit. Include your own authorized soundtrack only in private hosting; do not publicly distribute music without the necessary rights.
-3. In GitHub Settings → Pages, choose Deploy from a branch, select main and / (root), and Save.
-4. Visit the published Pages URL.
 
 ## Code
 - `index.html`: canvas and an edge-to-edge canvas.
